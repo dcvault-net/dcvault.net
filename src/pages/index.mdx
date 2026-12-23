@@ -6,8 +6,7 @@ hide_table_of_contents: true
 ---
 
 import {FeatureCards, FeatureCard, TopicGrid, TopicCard} from '@site/src/components/Home';
-import HubStatus from '@site/src/components/HubStatus';
-import ForumLatest from '@site/src/components/ForumLatest';
+import RecommendedHubs from '@site/src/components/RecommendedHubs';
 
 <div className="dcv-hero">
   <img className="dcv-hero__logo" src="/img/logo-full.png" alt="DCVault" />
@@ -22,7 +21,9 @@ import ForumLatest from '@site/src/components/ForumLatest';
   <FeatureCard title="Run a hub" href="/docs/hub/basics" cta="Get started as a hub operator" icon="server">From choosing hub software to scripting.</FeatureCard>
 </FeatureCards>
 
-<HubStatus compact address="adcs://hub.dcvault.net:5001/?kp=SHA256/RLDEY2QBXXO27D33UHYK3BAFVCW6MNQINNYN4FFAP2RL2MNFLM6A" />
+## Recommended hubs
+
+<RecommendedHubs />
 
 ## Explore the wiki
 
@@ -34,16 +35,6 @@ import ForumLatest from '@site/src/components/ForumLatest';
   <TopicCard title="Protocols & technical" href="/docs/protocols/nmdc" icon="code">NMDC, ADC, Tiger Tree Hashing, magnet links.</TopicCard>
   <TopicCard title="Community" href="/docs/community/faq" icon="users">FAQ, glossary, and how to contribute.</TopicCard>
   <TopicCard title="Community resources" href="/docs/community/resources" icon="link">Curated links to sites that contribute to the DC network.</TopicCard>
-  <TopicCard title="Hublist" icon="list" badge="Soon">A directory of public hubs. Coming soon.</TopicCard>
+  <TopicCard title="Archive" href="/archive" icon="archive">Preserved DC wikis, forums and mailing lists.</TopicCard>
 </TopicGrid>
 
-## Join the community
-
-Spot something missing or wrong? [Anyone can contribute](/docs/community/contributing), and this wiki grows with the community.
-
-<div className="dcv-community-row">
-  <ForumLatest />
-  <FeatureCard title="Ask on the forum" href="https://forum.dcvault.net" cta="Go to the forum" icon="users">
-    Questions, help, and chat with other people from the network.
-  </FeatureCard>
-</div>

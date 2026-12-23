@@ -151,17 +151,3 @@
 .footer__version a:hover {
   text-decoration: underline;
 }
-
-/* Two boxes side by side on the landing (latest forum topics + a CTA card) */
-.dcv-community-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.25rem;
-  margin: 1.5rem 0;
-  align-items: stretch;
-}
-@media (max-width: 768px) {
-  .dcv-community-row {
-    grid-template-columns: 1fr;
-  }
-}
