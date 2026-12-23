@@ -23,4 +23,4 @@ Such dir zum Eintragen eine oder mehrere Hublisten aus (etwa [DCHublist](https:/
 - [DCHublist.biz](https://dchublist.biz)
 - [Hublist.org.nz](http://hublist.org.nz)
 
-Das ist die andere Seite von [Hubs finden & beitreten](/de/docs/clients/finding-joining-hubs). Für Hilfe und Austausch mit anderen Betreibern ist das [Forum](https://forum.dcvault.net) ein guter Start.
+Das ist die andere Seite von [Hubs finden & beitreten](/de/docs/clients/finding-joining-hubs).

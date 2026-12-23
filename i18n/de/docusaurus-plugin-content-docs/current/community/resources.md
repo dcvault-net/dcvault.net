@@ -19,7 +19,6 @@ Eine Sammlung von Webseiten und Projekten rund um das Direct-Connect-Netzwerk: H
 
 ## Community-Foren
 
-- [DCVault.net Forum](https://forum.dcvault.net)
 - [DCHublist.org Forum](https://forum.dchublist.org/)
 - [DCHublist.biz Forum](https://dchublist.biz/?do=forum)
 - [DCBase.org Forum (Archiv)](https://dcbforum.dcvault.net)

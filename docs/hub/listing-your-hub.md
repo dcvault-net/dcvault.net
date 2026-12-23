@@ -23,4 +23,4 @@ To list your hub, pick one or more hublists (such as [DCHublist](https://dchubli
 - [DCHublist.biz](https://dchublist.biz)
 - [Hublist.org.nz](http://hublist.org.nz)
 
-This is the other side of [Finding & joining hubs](/docs/clients/finding-joining-hubs). For help and feedback from other operators, the [forum](https://forum.dcvault.net) is a good place to start.
+This is the other side of [Finding & joining hubs](/docs/clients/finding-joining-hubs).

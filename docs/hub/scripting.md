@@ -15,7 +15,6 @@ Each project ships its own scripting API and example scripts. See your software'
 
 ## Resources
 
-- [DCVault forum](https://forum.dcvault.net)
 - [PtokaX forum](http://forum.ptokax.org/)
 - [DCBase forum (archived)](https://web.archive.org/web/20250415105048/https://forum.dcbase.org/viewforum.php?f=31)
 - [Verlihub scripts](https://github.com/Verlihub/scripts/)

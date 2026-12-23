@@ -80,11 +80,6 @@ const sidebars: SidebarsConfig = {
         'community/resources',
         'community/ai-transparency',
         'community/support-hub',
-        {
-          type: 'link',
-          label: 'Forum',
-          href: 'https://forum.dcvault.net',
-        },
       ],
     },
   ],

@@ -13,13 +13,13 @@ Unten auf jeder Seite gibt es den Link „Diese Seite bearbeiten". Er öffnet di
 
 ## Etwas Größeres vorschlagen
 
-Für eine neue Seite, eine größere Überarbeitung oder alles, was du vorher besprechen willst, öffne ein Issue auf [GitHub](https://github.com/dcvault-net/dcvault.net) oder starte einen Thread im [Forum](https://forum.dcvault.net). So klären wir die Richtung, bevor du Arbeit investierst.
+Für eine neue Seite, eine größere Überarbeitung oder alles, was du vorher besprechen willst, öffne ein Issue auf [GitHub](https://github.com/dcvault-net/dcvault.net). So klären wir die Richtung, bevor du Arbeit investierst.
 
 ## Sprachen
 
 DCVault gibt es derzeit auf Englisch (der Hauptsprache) und Deutsch, und neue Sprachen sind willkommen. Englische Seiten liegen in `docs/`, jede Übersetzung unter `i18n/<locale>/`.
 
-Für eine neue Sprache öffne zuerst ein Issue oder einen [Forum](https://forum.dcvault.net)-Thread. Ein Maintainer trägt die Sprache in die Konfiguration ein, danach kannst du Seite für Seite übersetzen: Die Dateien spiegeln `docs/` unter `i18n/<locale>/docusaurus-plugin-content-docs/current/`. Du musst nicht alles auf einmal übersetzen.
+Für eine neue Sprache öffne zuerst ein Issue. Ein Maintainer trägt die Sprache in die Konfiguration ein, danach kannst du Seite für Seite übersetzen: Die Dateien spiegeln `docs/` unter `i18n/<locale>/docusaurus-plugin-content-docs/current/`. Du musst nicht alles auf einmal übersetzen.
 
 Wenn du auf Englisch oder Deutsch arbeitest, trag die Sprache bei, die dir liegt, und weise darauf hin, was noch fehlt. Ein Maintainer hilft.
 

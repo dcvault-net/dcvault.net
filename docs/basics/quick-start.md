@@ -32,5 +32,5 @@ Open the public hub list, pick a hub, and connect. Check its share rules first. 
 Browse a user's file list or search the hub, then download straight from other users. See [Searching & downloading](/docs/clients/searching-downloading).
 
 :::tip[Take your time]
-Everyone needs a little time to get used to DC. If something is unclear, ask on the [forum](https://forum.dcvault.net).
+Everyone needs a little time to get used to DC. If a step is unclear, the guides in the sidebar cover each one in more detail.
 :::

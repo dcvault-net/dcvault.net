@@ -19,7 +19,6 @@ A directory of websites and projects around the Direct Connect network: hublists
 
 ## Community forums
 
-- [DCVault.net Forum](https://forum.dcvault.net)
 - [DCHublist.org Forum](https://forum.dchublist.org/)
 - [DCHublist.biz Forum](https://dchublist.biz/?do=forum)
 - [DCBase.org Forum (Archive)](https://dcbforum.dcvault.net)

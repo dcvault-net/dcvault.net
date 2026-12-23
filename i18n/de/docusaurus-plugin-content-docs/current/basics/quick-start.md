@@ -32,5 +32,5 @@ Das Netzwerk lebt vom Teilen, und viele Hubs verlangen eine Mindest-Freigabe, be
 Stöbere in der Dateiliste eines Nutzers oder suche im Hub, dann lade direkt von anderen Nutzern. Siehe [Suchen & herunterladen](/de/docs/clients/searching-downloading).
 
 :::tip[Lass dir Zeit]
-Jeder braucht etwas Zeit, um sich an DC zu gewöhnen. Wenn etwas unklar ist, frag im [Forum](https://forum.dcvault.net).
+Jeder braucht etwas Zeit, um sich an DC zu gewöhnen. Wenn ein Schritt unklar ist, erklären die Anleitungen in der Seitenleiste jeden davon genauer.
 :::

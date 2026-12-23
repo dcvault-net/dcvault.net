@@ -124,12 +124,6 @@ export default async function createConfig(): Promise<Config> {
             className: 'dcv-ico dcv-ico--book',
           },
           {
-            href: 'https://forum.dcvault.net',
-            label: 'Forum',
-            position: 'left',
-            className: 'dcv-ico dcv-ico--forum',
-          },
-          {
             to: '/docs/community/support-hub',
             label: 'Support Hub',
             position: 'left',
@@ -168,7 +162,6 @@ export default async function createConfig(): Promise<Config> {
           {
             title: 'Community',
             items: [
-              {label: 'Forum', href: 'https://forum.dcvault.net'},
               {label: 'FAQ', to: '/docs/community/faq'},
               {label: 'Glossary', to: '/docs/community/glossary'},
               {label: 'Contributing', to: '/docs/community/contributing'},
