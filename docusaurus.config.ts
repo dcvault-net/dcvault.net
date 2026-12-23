@@ -179,7 +179,6 @@ export default async function createConfig(): Promise<Config> {
             title: 'More',
             items: [
               {label: 'GitHub', href: 'https://github.com/dcvault-net/dcvault.net'},
-              {label: 'Status', href: 'https://status.dcvault.net/'},
               // Raw HTML so we can set rel="me", which Mastodon uses to verify
               // the link back to https://mastodon.social/@dcvaultnet. A normal
               // footer item would get rel="noopener noreferrer" and not verify.

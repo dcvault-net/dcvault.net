@@ -1,0 +1,56 @@
+/* Recommended-hub cards: name + address + a brand Connect button. Theme-aware,
+   same card language as the rest of the landing. */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 1.25rem 1.4rem;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 12px;
+  background: var(--ifm-card-background-color, var(--ifm-background-surface-color));
+}
+
+.name {
+  font-weight: 650;
+  font-size: 1.15rem;
+}
+
+.address {
+  max-width: 100%;
+  overflow-x: auto;
+  white-space: nowrap;
+  font-size: 0.82rem;
+  padding: 0.3rem 0.55rem;
+}
+
+.connect {
+  display: inline-flex;
+  align-items: center;
+  margin-top: auto;
+  padding: 0.5rem 1.2rem;
+  border-radius: 8px;
+  background: var(--ifm-color-primary);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.15s ease;
+}
+.connect:hover {
+  background: var(--ifm-color-primary-dark);
+  color: #fff;
+  text-decoration: none;
+}
+[data-theme='dark'] .connect {
+  color: #10130a;
+}
+[data-theme='dark'] .connect:hover {
+  color: #10130a;
+}
