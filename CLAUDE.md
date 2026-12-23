@@ -80,7 +80,7 @@ Repo-Struktur:
   (de), mit Karten aus `src/components/Home`.
 - Komponenten (`src/components/`, sprachneutral, i18n über `labels`-Props): `Home`,
   `ClientTable`, `HubTable`, `Glossary`, `HubStatus` (Live-Hub-Status, User-Graph,
-  adcs-Connect), `ForumLatest` (neueste Forum-Themen mit Avataren).
+  adcs-Connect).
 - Swizzles: `src/theme/Root.tsx` (JSON-LD), `src/theme/Footer/Copyright` (Deploy-Commit im
   Footer). Nav-/Sidebar-Icons als CSS-Masken in `src/css/nav-icons.css`.
 - Analytics: cookieloses Matomo (`m.dcvault.net`) via `src/clientModules/matomo.ts`.
@@ -90,7 +90,6 @@ Repo-Struktur:
 Cloudflare Pages Functions (`functions/`, deployen mit der Seite):
 - `POST/GET /api/hub-status`: Empfänger für den Live-Status des Support-Hubs. D1-Datenbank
   `dcvault-hub-status` (Binding `DB` in `wrangler.toml`), Secret `HUB_STATUS_TOKEN`.
-- `GET /api/forum-latest`: proxyt `forum.dcvault.net/latest.json` (Edge-Cache).
 - Siehe `functions/README.md`. Der Hub und sein Push-Plugin liegen im luadch-ng-Repo, nicht hier.
 
 Arbeiten:
@@ -200,7 +199,7 @@ also vorerst weglassen, außer ich frage danach.
 
 | \*\*Protocols \& Technical\*\* / Protokolle \& Technik | NMDC Protocol / NMDC-Protokoll · ADC Protocol / ADC-Protokoll · TTH / Hashing · Magnet Links / Magnet-Links |
 
-| \*\*Community\*\* / Community | Forum (→ https://forum.dcvault.net) · FAQ · Glossary / Glossar · Contributing / Mitmachen |
+| \*\*Community\*\* / Community | FAQ · Glossary / Glossar · Contributing / Mitmachen |
 
 
 

@@ -15,7 +15,6 @@ Jedes Projekt bringt eine eigene Skript-API und Beispielskripte mit. Sieh in der
 
 ## Ressourcen
 
-- [DCVault-Forum](https://forum.dcvault.net)
 - [PtokaX-Forum](http://forum.ptokax.org/)
 - [DCBase-Forum (Archiv)](https://web.archive.org/web/20250415105048/https://forum.dcbase.org/viewforum.php?f=31)
 - [Verlihub-Scripts](https://github.com/Verlihub/scripts/)

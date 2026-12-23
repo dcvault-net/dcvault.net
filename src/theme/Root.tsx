@@ -23,7 +23,7 @@ export default function Root({children}: {children: ReactNode}): ReactNode {
         name: 'DCVault',
         url: siteUrl,
         logo: `${siteUrl}/img/logo.png`,
-        sameAs: ['https://github.com/dcvault-net', 'https://forum.dcvault.net'],
+        sameAs: ['https://github.com/dcvault-net'],
       },
       {
         '@type': 'WebSite',

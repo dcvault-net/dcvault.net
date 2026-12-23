@@ -13,13 +13,13 @@ Every page has an "Edit this page" link at the bottom. It opens the source file 
 
 ## Suggest something bigger
 
-For a new page, a larger rewrite, or anything you want to discuss first, open an issue on [GitHub](https://github.com/dcvault-net/dcvault.net) or start a thread on the [forum](https://forum.dcvault.net). That way we can agree on the shape before you put in the work.
+For a new page, a larger rewrite, or anything you want to discuss first, open an issue on [GitHub](https://github.com/dcvault-net/dcvault.net). That way we can agree on the shape before you put in the work.
 
 ## Languages
 
 DCVault currently comes in English (the main language) and German, and new languages are welcome. English pages live in `docs/`, each translation under `i18n/<locale>/`.
 
-To start a new language, open an issue or a [forum](https://forum.dcvault.net) thread first. A maintainer adds the locale to the config, then you can translate page by page: the files mirror `docs/` under `i18n/<locale>/docusaurus-plugin-content-docs/current/`. You do not have to translate everything at once.
+To start a new language, open an issue first. A maintainer adds the locale to the config, then you can translate page by page: the files mirror `docs/` under `i18n/<locale>/docusaurus-plugin-content-docs/current/`. You do not have to translate everything at once.
 
 If you work in English or German, contribute the language you are comfortable with and note what still needs updating. A maintainer will help.
 

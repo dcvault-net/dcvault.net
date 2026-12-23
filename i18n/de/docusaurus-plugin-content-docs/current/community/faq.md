@@ -66,6 +66,6 @@ Ja. Mit Hub-Software kannst du einen eigenen Hub betreiben und eigene Regeln set
 <details>
 <summary>Was ist DCVault?</summary>
 
-DCVault ist ein Community-Wiki und [Forum](https://forum.dcvault.net) rund um Direct Connect. Es ist nicht das Netzwerk selbst, sondern ein Ort, um es kennenzulernen und sich auszutauschen. [Jeder kann mitmachen](/de/docs/community/contributing).
+DCVault ist ein Community-Wiki rund um Direct Connect. Es ist nicht das Netzwerk selbst, sondern ein Ort, um es kennenzulernen und sich auszutauschen. [Jeder kann mitmachen](/de/docs/community/contributing).
 
 </details>

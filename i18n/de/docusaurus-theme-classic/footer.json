@@ -27,10 +27,6 @@
     "message": "Protokolle & Technik",
     "description": "The label of footer link with label=Protocols & Technical linking to /docs/protocols/nmdc"
   },
-  "link.item.label.Forum": {
-    "message": "Forum",
-    "description": "The label of footer link with label=Forum linking to https://forum.dcvault.net"
-  },
   "link.item.label.FAQ": {
     "message": "FAQ",
     "description": "The label of footer link with label=FAQ linking to /docs/community/faq"

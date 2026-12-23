@@ -11,10 +11,6 @@
     "message": "Wiki",
     "description": "Navbar item with label Wiki"
   },
-  "item.label.Forum": {
-    "message": "Forum",
-    "description": "Navbar item with label Forum"
-  },
   "item.label.Support Hub": {
     "message": "Support-Hub",
     "description": "Navbar item with label Support Hub"

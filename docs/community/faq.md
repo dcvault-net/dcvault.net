@@ -66,6 +66,6 @@ Yes. With hub software you can run your own hub and set your own rules. See [Run
 <details>
 <summary>What is DCVault?</summary>
 
-DCVault is a community wiki and [forum](https://forum.dcvault.net) about Direct Connect. It is not the network itself, it is a place to learn about it and discuss it. Anyone can [contribute](/docs/community/contributing).
+DCVault is a community wiki about Direct Connect. It is not the network itself, it is a place to learn about it and discuss it. Anyone can [contribute](/docs/community/contributing).
 
 </details>

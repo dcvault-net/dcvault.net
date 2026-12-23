@@ -5,7 +5,6 @@ network. Built with [Docusaurus](https://docusaurus.io/) and hosted on
 Cloudflare Pages.
 
 - Site: https://dcvault.net
-- Forum: https://forum.dcvault.net (separate system, not part of this repo)
 
 ## Requirements
 

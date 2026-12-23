@@ -17,15 +17,11 @@ const TEXT = {
     summary:
       'Community wiki for the Direct Connect (DC) peer-to-peer network: clients like DC++, hubs, the NMDC and ADC protocols, and file sharing. Available in English and German.',
     full: 'Full text of the DCVault wiki (English).',
-    optional: 'Optional',
-    forum: 'community discussion and support',
   },
   de: {
     summary:
       'Community-Wiki zum Direct-Connect-Peer-to-Peer-Netzwerk (DC): Clients wie DC++, Hubs, die Protokolle NMDC und ADC und Filesharing. Verfügbar auf Englisch und Deutsch.',
     full: 'Volltext des DCVault-Wikis (Deutsch).',
-    optional: 'Optional',
-    forum: 'Community-Austausch und Support',
   },
 };
 
@@ -91,7 +87,6 @@ module.exports = function llmsPlugin(context) {
           full += `\n\n---\n\n# ${p.title}\n\nSource: ${p.url}\n\n${cleanBody(p.body)}\n`;
         }
       }
-      idx += `\n## ${t.optional}\n\n- [Forum](https://forum.dcvault.net): ${t.forum}\n`;
 
       fs.writeFileSync(path.join(outDir, 'llms.txt'), idx, 'utf8');
       fs.writeFileSync(path.join(outDir, 'llms-full.txt'), full, 'utf8');
